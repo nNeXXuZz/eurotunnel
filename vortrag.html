@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <title>Eurotunnel</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="NeXXuZ (https://twitch.tv/nnexxuzz)">
+    <meta name="description" content="Vortrag über Eurotunnel">
+
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>
+                <a href="#einleitung">
+                     <svg 
+                        class="icon" xmlns="http://www.w3.org/2000/svg" 
+                        viewBox="0 -960 960 960" fill="#333333">
+                        <path d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"/>
+                    </svg>
+                    <span class="text">Einleitung</span>
+                </a>
+            </li>
+            <li>
+                <a href="#definition">
+                    <svg
+                        class="icon" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 -960 960 960" fill="#333333">
+                        <path d="M160-391h45l23-66h104l24 66h44l-97-258h-46l-97 258Zm81-103 38-107h2l38 107h-78Zm319-70v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-600q-38 0-73 9.5T560-564Zm0 220v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-380q-38 0-73 9t-67 27Zm0-110v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-490q-38 0-73 9.5T560-454ZM260-320q47 0 91.5 10.5T440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6Zm260 42q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-396q-33-14-68.5-21t-71.5-7q-47 0-93 12t-87 36v394Zm-40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q58 0 113.5 15T480-740q51-30 106.5-45T700-800q52 0 102 12t96 36q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59ZM280-499Z"/>
+                    </svg>
+                    <span class="text">Definition</span>
+                </a>
+            </li>
+            <li>
+                <a href="#aufbau">
+                    <svg 
+                        class="icon"
+                        xmlns="http://www.w3.org/2000/svg" 
+                        viewBox="0 -960 960 960" fill="#333333"
+                    >
+                        <path d="M756-120 537-339l84-84 219 219-84 84Zm-552 0-84-84 276-276-68-68-28 28-51-51v82l-28 28-121-121 28-28h82l-50-50 142-142q20-20 43-29t47-9q24 0 47 9t43 29l-92 92 50 50-28 28 68 68 90-90q-4-11-6.5-23t-2.5-24q0-59 40.5-99.5T701-841q15 0 28.5 3t27.5 9l-99 99 72 72 99-99q7 14 9.5 27.5T841-701q0 59-40.5 99.5T701-561q-12 0-24-2t-23-7L204-120Z"/>
+                    </svg>
+                    <span class="text">Aufbau</span>
+                </a>
+            </li>
+            <li>
+                <a href="#geschichte">
+                    <svg
+                        class="icon current"
+                        xmlns="http://www.w3.org/2000/svg" 
+                        viewBox="0 -960 960 960"
+                        fill="#333333"
+                    >
+                        <path d="M480-120q-138 0-240.5-91.5T122-440h82q14 104 92.5 172T480-200q117 0 198.5-81.5T760-480q0-117-81.5-198.5T480-760q-69 0-129 32t-101 88h110v80H120v-240h80v94q51-64 124.5-99T480-840q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-480q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T480-120Zm112-192L440-464v-216h80v184l128 128-56 56Z"/>
+                    </svg>
+                    <span class="text">Geschichte</span>
+                </a>
+            </li>
+            <li>
+                <a href="#fakten">
+                    <svg 
+                        class="icon" xmlns="http://www.w3.org/2000/svg" 
+                        viewBox="0 -960 960 960" fill="#333333">
+                        <path d="M222-200 80-342l56-56 85 85 170-170 56 57-225 226Zm0-320L80-662l56-56 85 85 170-170 56 57-225 226Zm298 240v-80h360v80H520Zm0-320v-80h360v80H520Z"/>
+                    </svg>
+                    <span class="text">Fakten</span>
+                </a>
+            </li>
+            <li>
+                <a href="#danke">
+                    <svg
+                        class="icon" 
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 -960 960 960"
+                        fill="#333333"
+                    >
+                        <path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/>
+                    </svg>
+                    <span class="text">Danke</span>
+                </a>
+            </li>            
+        </ul>
+    </nav>
+    <main>
+        <section id="einleitung">
+            <div class="content">
+                <div class="figures">
+                    <figure>
+                        <img 
+                            class="border shadow" 
+                            src="media/pictures/tunneleinfahrt-conquelles.jpg" 
+                            alt="Ausschnitt der Europa-Karte mit eingezeichnetem Verlauf des Eurotunnels"
+                        >
+                        <figcaption>
+                            <b>Tunneleinfahrt in Conquelle bei Calais</b>
+                            <em>
+                                Quelle: Billy69150, CC BY-SA 4.0,<br>
+                                <a href="https://commons.wikimedia.org/w/index.php?curid=37178883" target="_blank">
+                                    https://commons.wikimedia.org/w/index.php?curid=37178883
+                                </a>
+                            </em>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="text">
+                    <div class="headline">                    
+                        <h1>Der Eurotunnel</h1>
+                        <h2>
+                            <img class="icon" src="media/icons/home.svg" alt="Icon: Einleitung">
+                            Einleitung
+                        </h2>
+                    </div>
+                    
+                    <dl>
+                        <dt>Historische Zäsur:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Ende der geographischen Isolation Großbritanniens seit der Eiszeit. Bisheriger Verkehr über Schriffe und Flugzeug.
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <dt>Dimension:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Einziger Festlandweg unter dem Ärmelkanal hindurch.
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <dt>Relevanz:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Beendete die geographische Isolation Großbritanniens seit der Eiszeit.
+                                </li>
+                            </ul>
+                        </dd>
+                    </dl> 
+                    <p>
+                        <a href="#definition" class="button" role="button" aria-label="Weiter zur Seite 'Definition'">
+                            <svg 
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#333333"
+                            >
+                                <path d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"/>
+                            </svg>
+                            Definition
+                        </a>
+                    </p>                        
+                </div>
+            </div>
+        </section>
+
+         <section id="definition">
+            <div class="content">
+                <div class="figures">
+                    <figure>
+                        <img 
+                            class="border shadow" 
+                            src="media/pictures/eurotunnel-verlauf-aus-karte.png" 
+                            alt="Ausschnitt der Europa-Karte mit eingezeichnetem Verlauf des Eurotunnels"
+                        >
+                        <figcaption>
+                            <b>Streckenverlauf des Eurotunnels</b>
+                            <em>
+                                Quelle: Tschubby - CC BY-SA 3.0,<br>
+                                <a href="https://commons.wikimedia.org/w/index.php?curid=81435980#" target="_blank">https://commons.wikimedia.org/w/index.php?curid=81435980</a></em>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="text">
+                    <div class="headline">
+                        <h1>Der Eurotunnel</h1>
+                        <h2>
+                            <img class="icon" src="media/icons/definition.svg" alt="Icon: Definiton">
+                            Definition
+                        </h2>
+                    </div>
+                    <dl>
+                        <dt>Geografie:</dt>
+                        <dd>
+                            <ul>
+                                <li>Verbindung zwischen Folkestone in Kent (Großbritannien) und Coquelles bei Calais (Frankreich).</li>
+                            </ul>
+                        </dd>
+                        
+                        <dt>Klassifizierung:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Eisenbahntunnel mit dem weltweit längsten Unterwasser-Abschnitt (38 km).
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <dt>Betrieb:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Infrastruktur durch Getlink; Nutzung durch Eurostar (Personen), Shuttles (PKW/LKW) und Güterzüge.
+                                </li>
+                            </ul>
+                        </dd>
+                    </dl>
+
+                    <p>
+                        <a href="#aufbau" class="button" role="button" aria-label="Weiter zur Seite 'Aufbau'">
+                            <svg 
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#333333"
+                            >
+                                <path d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"/>
+                            </svg>
+                            Aufbau
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="aufbau">
+            <div class="content">
+                <div class="figures">
+                    <figure>
+                        <img src="media/pictures/querschnitt.svg" alt="">
+                        <figcaption>
+                            <b>Querschnitt durch den Eurotunnel</b>
+                            <em>Quelle:NeXXuZ</em>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img class="border shadow" src="media/pictures/eurotunnel-laengsschnitt.png" alt="">
+                        <figcaption>
+                            <b>Längsschnitt durch den Eurotunnel</b>
+                            <em>
+                                Quelle:Commander Keane, CC BY-SA 4.0<br>
+                                <a href="https://commons.wikimedia.org/w/index.php?curid=3430753" target="_blank">
+                                    https://commons.wikimedia.org/w/index.php?curid=3430753
+                                </a>
+                            </em>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="text">
+                    <div class="headline">
+                        <h1>Der Eurotunnel</h1>
+                        <h2>
+                            <img class="icon" src="media/icons/construction.svg" alt="Icon: Aufbau">
+                            Aufbau
+                        </h2>
+                    </div>
+                    <dl>
+                        <dt>Drei-Röhren-System:</dt>
+                        <dd>
+                            <ul>
+                                <li>Zwei Fahrtunnel (Ø 7,6 m) und ein zentraler Servicetunnel (Ø 4,8 m) zur Wartung und Sicherheit.</li>
+                            </ul>
+                        </dd>
+
+                        <dt>Sicherheit & Logistik:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Verbindung der Fahrtunnel durch Belüftungskanäle (Druckausgleich alle 250 m), Sicherheits-Querschläge zum Servicetunnel (alle 375 m) und zwei untermeerische Überleitstellen (Crossovers) für Gleiswechsel.
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <dt>Geologie & Tiefe:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Verlauf in wasserundurchlässiger Kalkmergelschicht.
+                                </li>
+                                <li>
+                                    Bis zu 75 m unter dem Meeresspiegel.
+                                </li>
+                            </ul>
+                        </dd>
+                    </dl>
+    
+                    <p>
+                        <a href="#geschichte" class="button" role="button" aria-label="Weiter zur Seite 'Geschichte'">
+                            <svg 
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#333333"
+                            >
+                                <path d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"/>
+                            </svg>
+                            Geschichte
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="geschichte">
+            <div class="content">
+                <div class="figures">
+                    <figure>
+                        <img 
+                            class="border shadow"
+                            src="media/pictures/historischer-plan.jpg"
+                            alt="Historischer Plan aus dem 19. Jahrhundert" 
+                        >
+                        <figcaption>
+                            <b>Historischer Plan aus dem 19. Jahrhundert</b>
+                            <em>
+                                Quelle: Hedning to Swedish Wikipedia - red. D:r L. A. Forssman, Nittonde århundradet. En populär framställning af de vigtigaste momenten i vårt århundrades materiela utveckling. (1878), Gemeinfrei<br>
+                                <a href="https://commons.wikimedia.org/w/index.php?curid=1003947 target="_blank" rel="noopener noreferrer">https://commons.wikimedia.org/w/index.php?curid=1003947</a>
+                            </em>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="text">
+                    <div class="headline">
+                        <h1>Der Eurotunnel</h1>
+                        <h2>
+                            <img class="icon" src="media/icons/history.svg" alt="Icon: Geschichte">
+                            Geschichte
+                        </h2>
+                    </div>
+                    <dl>
+                        <dt>Langer Vorlauf:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Langer Vorlauf: Erste Pläne 1802.
+                                </li>
+                            </ul>
+                        </dd>
+                        
+                        <dt>Bauphase:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Baubeginn des aktuellen Tunnels 1987.
+                                </li>
+                                <li>
+                                    1990 reichten sich britische und französische Arbeiter in 40 m Tiefe beim Durchstich des Tunnels die Hände.
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <dt>Eröffnung:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Offizielle Inbetriebnahme am 6. Mai 1994 durch Queen Elisabeth II. und François Mitterrand.
+                                </li>
+                            </ul>
+                        </dd>
+                    </dl>
+                    <p>
+                        <a href="#fakten" class="button" role="button" aria-label="Weiter zur Seite 'Fakten'">
+                            <svg 
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#333333"
+                            >
+                                <path d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"/>
+                            </svg>
+                            Fakten
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="fakten">
+            <div class="content">
+                <div class="figures">
+                    <figure>
+                        <img
+                            class="border shadow" 
+                            src="media/pictures/eurotunnel-tunnelbohrmaschine.jpg" 
+                            alt="Tunnelbohrmaschine im Eurotunnel"
+                        >
+                        <figcaption>
+                            <b>Tunnelbohrmaschine im Eurotunnel</b>
+                            <em>
+                                Quelle: Tambo., CC BY-SA 3.0,<br>
+                                <a href="https://commons.wikimedia.org/w/index.php?curid=18085972" target="_blank" rel="noopener noreferrer">
+                                    https://commons.wikimedia.org/w/index.php?curid=18085972
+                                </a>
+                            </em>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="text">
+                    <div class="headline">
+                        <h1>Der Eurotunnel</h1>
+                        <h2>
+                            <img class="icon" src="media/icons/checklist.svg" alt="Icon: Fakten">
+                            Fakten
+                        </h2>
+                    </div>
+                    <dl>
+                        <dt>Präzision:</dt>
+                        <dd>
+                            <ul>
+                                <li>
+                                    Nur 35,8 cm Abweichung beim Zusammentreffen der Tunnelbohrmaschinen.
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <dt>Ökologie:</dt>
+                        <dd>
+                            <ul>
+                                <li>Aus dem britischen Aushub entstand der 36 Hektar große Park <q>Samphire Hoe</q>.</li>
+                            </ul>
+                        </dd>
+
+                        <dt>Frachtaufkommen</dt>
+                        <dd>
+                            <ul>
+                                <li>Rund 20 Mio. Passagiere und 20 Mio. Tonnen Frachtpro Jahr</li>
+                            </ul>
+                        </dd>                        
+                    </dl>
+    
+                    <p>
+                        <a href="#danke" class="button" role="button" aria-label="Weiter zur Seite 'Danke'">
+                            <svg 
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#333333"
+                            >
+                                <path d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"/>
+                            </svg>
+                            Danke
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="danke">
+            <div class="content">
+
+                <div class="figures">
+                    <figure>
+                        <img src="media/pictures/thank-you.png" alt="Grafik mit dem Text 'Thank you'">
+                        <figcaption>
+                            Quelle: 
+                            <a href="https://pixabay.com/users/geralt-9301/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2490552">
+                                Gerd Altmann
+                            </a>
+                            von 
+                            <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=2490552">
+                                Pixabay
+                            </a>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="text">
+                    <div class="headline">
+                        <h1>Der Eurotunnel</h1>
+                        <h2>
+                            <img class="icon" src="media/icons/heart.svg" alt="Icon: Herz">
+                            <span>Danke&nbsp;fürs&nbsp;Zuhören</span>
+                        </h2>
+                    </div>
+                    <dl>
+                        <dt>Fragen?</dt>
+                        <dd>
+                            <ul>
+                                <li>Bei Fragen wenden Sie sich an an ihren Arzt und Apotheker 😅!</li>
+                            </ul>
+                        </dd>
+                    </dl>
+                    <p>
+                        <a href="#einleitung" class="button" role="button" aria-label="Weiter zur Seite 'Einleitung'">
+                            <svg 
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#333333"
+                            >
+                                <path d="M383-480 200-664l56-56 240 240-240 240-56-56 183-184Zm264 0L464-664l56-56 240 240-240 240-56-56 183-184Z"/>
+                            </svg>
+                            Einleitung
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
